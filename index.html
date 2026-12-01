@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tony Koike · Body Recovery Japan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Japanese chiropractic, spinal decompression and myofascial release in Orlando, FL. Full-body sessions with Tony Koike, Body Recovery Japan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&text=%E4%BD%93%E6%95%B4%E5%9B%9E%E5%BE%A9%E6%97%A5%E6%9C%AC&display=swap">
+<style>
+/* Layout: boutique Japanese clinic. Charcoal and slatted-wood bands alternate with warm paper sections; one red seal per view. */
+:root{
+  --ink:#141414;        /* charcoal, the black scrubs */
+  --ink-2:#1E1D1B;      /* raised charcoal */
+  --wood:#B8743A;       /* amber wood slats, CTAs */
+  --wood-dk:#9A5F2C;    /* wood hover / text on paper */
+  --paper:#F5F1EA;      /* warm off-white */
+  --paper-2:#ECE5D9;    /* deeper paper for cards */
+  --stone:#8A8580;      /* secondary text */
+  --stone-dk:#5E5955;   /* secondary text on paper (contrast) */
+  --seal:#B3262E;       /* Japanese red, tiny accents only */
+  --line-dk:rgba(245,241,234,.12);
+  --line-lt:rgba(20,20,20,.12);
+  --f-display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --f-body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-jp:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --wrap:1180px;
+  --r:6px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:700;line-height:1.02;text-wrap:balance;margin:0;letter-spacing:.005em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--f-body);font-size:.92rem;font-weight:700;letter-spacing:.01em;color:var(--wood-dk);display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--seal)}
+.dark .eyebrow{color:var(--wood)}
+.section{padding-block:clamp(64px,9vw,112px)}
+.h2{font-size:clamp(2.4rem,5.2vw,3.9rem);text-transform:uppercase}
+.lede{font-size:1.075rem;color:var(--stone-dk);max-width:60ch}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .lede{color:#B7B1AA}
+:focus-visible{outline:2px solid var(--wood);outline-offset:3px;border-radius:3px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:var(--f-body);font-weight:700;font-size:.95rem;letter-spacing:.02em;padding:.95rem 1.5rem;border-radius:var(--r);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-wood{background:var(--wood);color:#fff}
+.btn-wood:hover{background:var(--wood-dk)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.on-paper .btn-ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+.link-arrow{font-weight:700;font-size:.9rem;color:var(--wood-dk);text-decoration:none;display:inline-flex;gap:.4rem;align-items:center}
+.link-arrow:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* Seal mark */
+.seal{display:inline-grid;place-items:center;width:42px;height:42px;background:var(--seal);color:#fff;font-family:var(--f-jp);font-weight:700;font-size:1.45rem;border-radius:4px;line-height:1;flex:none}
+
+/* Top bar */
+.topbar{background:var(--wood);color:#fff;font-size:.86rem;font-weight:600;text-align:center}
+.topbar a{display:block;padding:.55rem 1rem;text-decoration:none}
+.topbar a span{text-decoration:underline;text-underline-offset:3px}
+
+/* Header */
+.header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--ink);color:var(--paper);border-bottom:1px solid var(--line-dk)}
+.header .wrap{display:flex;align-items:center;gap:1.5rem;min-height:76px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;flex:none}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name b{font-family:var(--f-display);font-size:1.6rem;letter-spacing:.06em;text-transform:uppercase}
+.brand-name small{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--wood);font-weight:700;margin-top:.25rem}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto}
+.nav>.nav-item{position:relative}
+.nav-btn{background:none;border:0;color:var(--paper);font:600 .9rem var(--f-body);padding:.7rem .8rem;cursor:pointer;display:flex;align-items:center;gap:.3rem;text-decoration:none;border-radius:4px;white-space:nowrap}
+.nav-btn:hover,.nav-item:focus-within>.nav-btn,.nav-item.open>.nav-btn{color:var(--wood)}
+.nav-btn .chev{width:10px;height:10px;transition:transform .2s}
+.nav-item.open .chev{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);background:var(--paper);color:var(--ink);border-radius:8px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:1.25rem;min-width:260px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s}
+.dropdown::before{content:"";position:absolute;inset:-12px 0 auto;height:12px}
+.nav-item:hover>.dropdown,.nav-item.open>.dropdown{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.dropdown a{display:block;padding:.45rem .6rem;border-radius:4px;text-decoration:none;font-size:.92rem;font-weight:500}
+.dropdown a:hover{background:var(--paper-2);color:var(--wood-dk)}
+.mega{display:grid;grid-template-columns:repeat(3,minmax(170px,1fr)) 230px;gap:1rem 1.5rem;width:min(900px,92vw)}
+.mega h4{font-family:var(--f-body);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone-dk);margin:0 0 .4rem .6rem;font-weight:700}
+.mega-promo{background:var(--ink);color:var(--paper);border-radius:6px;padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;background-image:repeating-linear-gradient(90deg,rgba(184,116,58,.14) 0 6px,transparent 6px 14px)}
+.mega-promo h5{font-family:var(--f-display);font-size:1.5rem;text-transform:uppercase;margin:0;line-height:1}
+.mega-promo p{font-size:.85rem;color:#C9C2B9}
+.mega-promo a.btn{padding:.6rem 1rem;font-size:.85rem;color:#fff}
+.mega-promo a.btn:hover{background:var(--wood-dk);color:#fff}
+.mega-all{grid-column:1/4;border-top:1px solid var(--line-lt);padding-top:.6rem}
+.mega-all a{display:inline-block;color:var(--wood-dk);font-weight:700}
+.header-cta{display:flex;align-items:center;gap:1rem;flex:none}
+.phone{font-weight:700;font-size:.95rem;text-decoration:none;display:flex;align-items:center;gap:.45rem;white-space:nowrap}
+.phone svg{width:16px;height:16px;color:var(--wood)}
+.header .btn{padding:.75rem 1.15rem;font-size:.88rem}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line-dk);color:var(--paper);width:46px;height:46px;border-radius:6px;cursor:pointer;place-items:center}
+.burger svg{width:22px;height:22px}
+
+/* Mobile drawer */
+.drawer{position:fixed;inset:0;z-index:80;background:var(--ink);color:var(--paper);padding:calc(env(safe-area-inset-top,0px) + 14px) max(20px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 20px) max(20px,env(safe-area-inset-left,0px));overflow-y:auto;transform:translateX(100%);transition:transform .28s ease;visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.drawer details{border-bottom:1px solid var(--line-dk)}
+.drawer summary,.drawer .d-link{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:1rem 0;font-family:var(--f-display);font-size:1.6rem;text-transform:uppercase;font-weight:600;cursor:pointer;text-decoration:none;border-bottom:1px solid var(--line-dk)}
+.drawer details summary{border-bottom:0}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary::after{content:"+";font-family:var(--f-body);color:var(--wood);font-size:1.4rem}
+.drawer details[open] summary::after{content:"–"}
+.drawer details a{display:block;padding:.45rem 0 .45rem .9rem;color:#C9C2B9;text-decoration:none;border-left:2px solid var(--line-dk)}
+.drawer details div{padding-bottom:1rem}
+.drawer-cta{display:grid;gap:.75rem;margin-top:1.5rem}
+.drawer-cta .btn{width:100%}
+
+/* Hero */
+.hero{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.hero>.wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding-block:clamp(48px,7vw,88px)}
+.hero-kicker{font-size:1rem;font-weight:700;color:var(--wood);display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.hero-kicker i{font-style:normal;color:var(--stone)}
+.hero h1{font-size:clamp(3.4rem,8.4vw,6.6rem);text-transform:uppercase;margin:1rem 0 1.2rem;line-height:.9}
+.hero h1 em{font-style:normal;display:block;color:transparent;-webkit-text-stroke:2px var(--paper)}
+.hero-sub{font-size:1.1rem;color:#C9C2B9;max-width:46ch}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-ctas .btn-ghost{color:var(--paper)}
+.hero-trust{display:flex;align-items:center;gap:.8rem;margin-top:2rem;font-size:.85rem;color:var(--stone)}
+.hero-trust b{color:var(--paper)}
+.hero-media{position:relative;min-width:0}
+.hero-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;max-width:100%}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-photo::after{content:"";position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,rgba(20,20,20,.75))}
+.badge{position:absolute;background:var(--paper);color:var(--ink);border-radius:6px;padding:.7rem .95rem;box-shadow:0 14px 34px rgba(0,0,0,.35);display:flex;flex-direction:column;line-height:1.1;z-index:2}
+.badge b{font-family:var(--f-display);font-size:1.75rem;letter-spacing:.01em}
+.badge span{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--stone-dk)}
+.badge.b1{top:8%;left:-28px}
+.badge.b2{top:40%;right:-22px}
+.badge.b3{bottom:7%;left:-18px;background:var(--wood);color:#fff}
+.badge.b3 span{color:#FBE9D8}
+.stats-strip{border-top:1px solid var(--line-dk)}
+.stats-strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.stats-strip li{padding:1.3rem 1rem;border-left:1px solid var(--line-dk);display:flex;flex-direction:column;gap:.1rem}
+.stats-strip li:first-child{border-left:0;padding-left:0}
+.stats-strip b{font-family:var(--f-display);font-size:1.9rem;color:var(--paper);line-height:1}
+.stats-strip span{font-size:.75rem;color:var(--stone);text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+
+/* What we fix */
+.fix-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.fix-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-lt);border:1px solid var(--line-lt);border-radius:8px;overflow:hidden}
+.fix-card{background:var(--paper);padding:2rem 1.75rem;display:flex;flex-direction:column;gap:.75rem;transition:background .2s;min-width:0}
+.fix-card:hover{background:#fff}
+.fix-card .ico{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--wood);display:grid;place-items:center}
+.fix-card .ico svg{width:22px;height:22px}
+.fix-card h3{font-size:1.75rem;text-transform:uppercase}
+.fix-card p{color:var(--stone-dk);font-size:.96rem;flex:1}
+
+/* Pills */
+.treat{margin-top:3.5rem;display:grid;grid-template-columns:280px 1fr;gap:2rem;align-items:start}
+.treat h3{font-size:1.9rem;text-transform:uppercase}
+.treat p{color:var(--stone-dk);font-size:.95rem;margin-top:.4rem}
+.pills{display:flex;flex-wrap:wrap;gap:.55rem}
+.pills a{padding:.5rem .95rem;border:1px solid var(--line-lt);border-radius:999px;text-decoration:none;font-size:.88rem;font-weight:600;background:#fff;transition:all .2s}
+.pills a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* Offer */
+.offer{background:var(--ink-2);color:var(--paper);position:relative;overflow:hidden}
+.slats{background-color:#7A4A22;background-image:repeating-linear-gradient(90deg,#C17E43 0 9px,#A9672F 9px 12px,#3A2412 12px 17px)}
+.offer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.offer-big{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin:1.5rem 0 1rem}
+.offer-big b{font-family:var(--f-display);font-size:clamp(4.5rem,10vw,7.5rem);line-height:.85;color:var(--wood)}
+.offer-big span{font-family:var(--f-display);font-size:1.6rem;text-transform:uppercase;line-height:1.05}
+.offer-big span small{display:block;font-family:var(--f-body);font-size:.8rem;letter-spacing:.12em;color:var(--stone);font-weight:700}
+.tag{display:inline-block;background:var(--seal);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.14em;padding:.3rem .6rem;border-radius:3px;text-transform:uppercase}
+.checks{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.7rem}
+.checks li{display:flex;gap:.75rem;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--wood) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.offer-note{margin-top:1.5rem;font-size:.92rem;color:#B7B1AA}
+.spot{border-radius:10px;overflow:hidden;background:var(--paper);color:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.spot-top{height:120px;position:relative}
+.spot-top img{position:absolute;right:20px;bottom:-46px;width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:4px solid var(--paper)}
+.spot-top .seal{position:absolute;left:20px;top:20px}
+.spot-body{padding:1.75rem;display:flex;flex-direction:column;gap:1rem}
+.spot-body h3{font-size:2.1rem;text-transform:uppercase;padding-right:110px}
+.spot-body p{color:var(--stone-dk);font-size:.94rem}
+.spot-body .btn{width:100%}
+.spot-body small{display:flex;gap:.4rem;align-items:center;font-size:.8rem;color:var(--stone-dk)}
+.spot-body small svg{width:14px;height:14px}
+
+/* Meet */
+.meet-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.meet-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5}
+.meet-photo img{width:100%;height:100%;object-fit:cover}
+.meet-photo .kanji{position:absolute;right:16px;top:16px;writing-mode:vertical-rl;font-family:var(--f-jp);font-size:1.6rem;color:#fff;background:var(--seal);padding:.6rem .35rem;border-radius:4px;letter-spacing:.2em}
+.quote{font-family:var(--f-display);font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.05;text-transform:uppercase;margin:1.1rem 0 1.25rem;color:var(--ink)}
+.quote span{color:inherit}
+.meet p+p{margin-top:1rem}
+.meet .lede{max-width:58ch}
+.meet-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0;border-block:1px solid var(--line-lt);padding-block:1.4rem}
+.meet-stats b{font-family:var(--f-display);font-size:2.6rem;line-height:1;display:block}
+.meet-stats span{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--stone-dk);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}
+.chips span{font-size:.8rem;font-weight:700;padding:.4rem .8rem;border-radius:4px;background:var(--paper-2);display:inline-flex;align-items:center;gap:.4rem}
+.chips span.pro{background:var(--ink);color:var(--paper)}
+.chips span.pro::before{content:"";width:6px;height:6px;background:var(--seal);border-radius:50%}
+.meet-actions{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+.press{display:flex;gap:.75rem;flex-wrap:wrap}
+.press div{border:1px solid var(--line-lt);border-radius:6px;padding:.5rem .8rem;line-height:1.15}
+.press small{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone-dk);font-weight:700}
+.press b{font-family:var(--f-display);font-size:1.15rem;text-transform:uppercase}
+
+/* Reviews */
+.reviews{background:var(--paper-2)}
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.rating{display:flex;align-items:center;gap:1rem}
+.rating b{font-family:var(--f-display);font-size:3.6rem;line-height:1}
+.stars{color:var(--wood);letter-spacing:.1em;font-size:1.05rem}
+.rating small{display:block;font-size:.8rem;color:var(--stone-dk)}
+.rev-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2.5rem)/3);gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem;scrollbar-width:none}
+.rev-track::-webkit-scrollbar{display:none}
+.rev{scroll-snap-align:start;background:var(--paper);border-radius:8px;padding:1.75rem;display:flex;flex-direction:column;gap:1rem;min-width:0;position:relative}
+.rev p{font-size:.98rem;flex:1}
+.rev footer{display:flex;align-items:center;gap:.75rem}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--wood);display:grid;place-items:center;font-weight:800;font-family:var(--f-display);font-size:1.2rem}
+.rev footer b{display:block;font-size:.92rem}
+.rev footer small{font-size:.75rem;color:var(--stone-dk)}
+.sample{position:absolute;top:1rem;right:1rem;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--stone-dk);border:1px dashed var(--stone);padding:.15rem .4rem;border-radius:3px}
+.rev-nav{display:flex;gap:.5rem}
+.rev-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.rev-nav button:hover{background:var(--ink);color:var(--paper)}
+.rev-nav svg{width:18px;height:18px}
+.rev-foot{margin-top:1.75rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;font-size:.85rem;color:var(--stone-dk)}
+
+/* Athletes */
+.ath-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.ath ul.checks{grid-template-columns:1fr 1fr;gap:.8rem 1.5rem}
+.statcard{margin-top:2rem;display:flex;gap:1.25rem;align-items:center;background:var(--ink-2);border:1px solid var(--line-dk);border-radius:8px;padding:1.25rem 1.5rem}
+.statcard b{white-space:nowrap;font-family:var(--f-display);font-size:3.4rem;line-height:.9;color:var(--wood)}
+.statcard p{font-size:.92rem;color:#C9C2B9}
+.statcard p strong{color:var(--paper);display:block;font-size:1rem}
+.ath .btn{margin-top:2rem}
+.ath-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5}
+.ath-photo img{width:100%;height:100%;object-fit:cover}
+.ath-photo .badge{left:16px;bottom:16px;top:auto;right:auto}
+.marquee{border-top:1px solid var(--line-dk);margin-top:clamp(56px,7vw,88px);padding-top:1.5rem}
+.marquee p{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);font-weight:700;margin-bottom:1rem}
+.marquee-viewport{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:scroll 32s linear infinite}
+.marquee-track span{font-family:var(--f-display);font-size:1.9rem;text-transform:uppercase;color:#6F6A65;white-space:nowrap;display:flex;align-items:center;gap:3rem}
+.marquee-track span::after{content:"";width:8px;height:8px;background:var(--wood);transform:rotate(45deg)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--ink)}
+.strip figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.strip figure:hover img{transform:scale(1.04)}
+.strip figcaption{position:absolute;left:14px;bottom:14px;background:rgba(20,20,20,.82);color:var(--paper);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.4rem .7rem;border-radius:4px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.about-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.tile{background:#fff;border-radius:8px;padding:1.4rem 1.2rem;border:1px solid var(--line-lt)}
+.tile b{font-family:var(--f-display);font-size:2.3rem;line-height:1;display:block}
+.tile span{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--stone-dk);font-weight:700}
+.about-note{margin-top:1.5rem;font-size:.9rem;color:var(--stone-dk)}
+.hours{background:var(--ink);color:var(--paper);border-radius:8px;padding:2rem}
+.hours h3{font-size:1.9rem;text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:.75rem}
+.hours dl{display:grid;grid-template-columns:1fr auto;margin:0;font-variant-numeric:tabular-nums}
+.hours dt,.hours dd{margin:0;padding:.6rem 0;border-bottom:1px solid var(--line-dk);font-size:.95rem}
+.hours dd{text-align:right;color:#C9C2B9}
+.hours dd.closed{color:var(--stone)}
+.hours .today{color:var(--wood);font-weight:700}
+.hours .open-now{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:1rem;color:#C9C2B9}
+.hours .open-now i{width:8px;height:8px;border-radius:50%;background:var(--stone)}
+.hours .open-now.is-open i{background:#5BAA6A}
+.hours address{font-style:normal;margin-top:1.25rem;font-size:.92rem;color:#C9C2B9}
+
+/* Massage */
+.mass-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.mass-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5}
+.mass-photo img{width:100%;height:100%;object-fit:cover}
+.mass-photo .badge{left:16px;top:16px}
+.mass ul.checks li::before{background-color:var(--ink)}
+.mass .btn{margin-top:2rem}
+.band{margin-top:clamp(56px,7vw,88px);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;padding:clamp(28px,4vw,48px);background:var(--ink);color:var(--paper);position:relative}
+.band::before{content:"";position:absolute;inset:0 auto 0 0;width:14px}
+.band h3{font-size:clamp(2rem,4vw,3rem);text-transform:uppercase}
+.band p{color:#C9C2B9;margin-top:.5rem}
+.band-ctas{display:flex;gap:.75rem;flex-wrap:wrap}
+.band .btn-ghost{color:var(--paper)}
+
+/* Footer */
+.footer{background:var(--ink);color:#C9C2B9;font-size:.92rem}
+.footer .wrap{padding-block:64px 0}
+.f-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr 1fr;gap:2.5rem}
+.footer h4{font-family:var(--f-body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--paper);margin-bottom:1rem;font-weight:800}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer a{text-decoration:none}
+.footer a:hover{color:var(--wood)}
+.f-brand p{margin-top:1rem;max-width:34ch}
+.socials{display:flex;gap:.5rem;margin-top:1.25rem}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line-dk);display:grid;place-items:center;color:var(--paper)}
+.socials a:hover{background:var(--wood);border-color:var(--wood);color:#fff}
+.socials svg{width:18px;height:18px}
+.f-hours li{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums}
+.mapcard{margin-top:3rem;border-radius:8px;overflow:hidden;position:relative;height:220px;display:block;background:#1C1B19}
+.mapcard svg.map{position:absolute;inset:0;width:100%;height:100%}
+.mapcard .pin{position:absolute;left:50%;top:44%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.mapcard .pin span{background:var(--paper);color:var(--ink);font-weight:700;font-size:.82rem;padding:.45rem .75rem;border-radius:5px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.mapcard .pin i{width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--seal);transform:rotate(-45deg);border:3px solid var(--paper)}
+.mapcard .open{position:absolute;right:14px;bottom:14px;background:var(--wood);color:#fff;font-weight:700;font-size:.82rem;padding:.55rem .9rem;border-radius:5px}
+.f-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line-dk);margin-top:2.5rem;padding-block:1.5rem calc(1.5rem + env(safe-area-inset-bottom,0px));font-size:.8rem;color:var(--stone)}
+.f-bottom nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+
+/* Sticky mobile CTA */
+.mobile-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ink);border-top:1px solid var(--line-dk);padding:.6rem max(12px,env(safe-area-inset-right,0px)) calc(.6rem + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));gap:.5rem;grid-template-columns:1.4fr 1fr}
+.mobile-cta .btn{padding:.8rem .5rem;font-size:.88rem}
+.mobile-cta .btn-ghost{color:var(--paper)}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);background:var(--paper);color:var(--ink);padding:.7rem 1.1rem;border-radius:6px;font-weight:700;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;transition:all .25s;z-index:90;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Language picker */
+.lang{position:relative;display:flex;align-items:center;flex:none}
+.lang svg{position:absolute;left:10px;width:15px;height:15px;color:var(--wood);pointer-events:none}
+.lang select{appearance:none;-webkit-appearance:none;background:transparent;color:var(--paper);border:1px solid var(--line-dk);border-radius:6px;font:700 .85rem var(--f-body);padding:.6rem 1.6rem .6rem 2rem;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1 3l4 4 4-4' fill='none' stroke='%23B8743A' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .55rem center;background-size:10px}
+.lang select:hover{border-color:var(--wood)}
+.lang select option{color:#141414;background:#F5F1EA}
+.drawer .lang{margin-top:1rem}
+.drawer .lang select{width:100%;padding-block:.85rem}
+/* Japanese typography */
+html[lang="ja"]{--f-display:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;--f-body:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif}
+html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3,html[lang="ja"] .quote{font-weight:900;line-height:1.2;letter-spacing:0}
+html[lang="ja"] .hero h1 em{color:var(--wood);-webkit-text-stroke:0}
+html[lang="ja"] .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.12}
+html[lang="ja"] .h2{font-size:clamp(1.9rem,4vw,3rem)}
+html[lang="ja"] .fix-card h3{font-size:1.4rem}
+html[lang="ja"] .quote{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+html[lang="ja"] .marquee-track span{font-size:1.5rem;font-weight:700}
+html[lang="ja"] body{line-height:1.8}
+html[lang="pt"] .hero h1,html[lang="es"] .hero h1{font-size:clamp(3.2rem,7.6vw,6rem)}
+
+/* Responsive */
+@media (max-width:1440px){ .header-cta .phone{display:none} }
+@media (max-width:1180px){
+  .nav,.header-cta .phone{display:none}
+  .header-cta{margin-left:auto}
+  .burger{display:grid;margin-left:0}
+}
+@media (max-width:900px){
+  .hero>.wrap,.offer-grid,.meet-grid,.ath-grid,.about-grid,.mass-grid{grid-template-columns:1fr}
+  .hero-media{max-width:460px;margin-inline:auto;width:100%;padding-inline:20px}
+  .badge.b1{left:0}.badge.b2{right:0}.badge.b3{left:0}
+  .stats-strip ul{grid-template-columns:repeat(3,1fr)}
+  .stats-strip li:nth-child(n+4){border-top:1px solid var(--line-dk)}
+  .stats-strip li:nth-child(4){border-left:0;padding-left:0}
+  .fix-grid{grid-template-columns:1fr 1fr}
+  .treat{grid-template-columns:1fr}
+  .rev-track{grid-auto-columns:calc((100% - 1.25rem)/2)}
+  .meet-photo,.mass-photo,.ath-photo{max-width:520px}
+  .mass-photo{order:2}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .header .lang select{padding:.55rem 1.4rem .55rem 1.9rem;font-size:.8rem}
+  .header .wrap{gap:.75rem}
+  .brand-name small{letter-spacing:.2em}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+  .mobile-cta{display:grid}
+  .header .btn{display:none}
+  .header .wrap{min-height:66px}
+  .brand-name b{font-size:1.35rem}
+  .seal{width:36px;height:36px;font-size:1.2rem}
+  .stats-strip ul{grid-template-columns:1fr 1fr}
+  .stats-strip li{border-left:0!important;padding-left:0!important;border-top:1px solid var(--line-dk)}
+  .stats-strip li:nth-child(-n+2){border-top:0}
+  .stats-strip li:nth-child(5){grid-column:1/3}
+  .fix-grid{grid-template-columns:1fr}
+  .rev-track{grid-auto-columns:88%}
+  .meet-stats b{font-size:2rem}
+  .ath ul.checks{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip figure:last-child{display:none}
+  .about-tiles{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .tile{padding:1rem .8rem}.tile b{font-size:1.8rem}
+  .f-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 100%}
+  .badge{padding:.55rem .75rem}.badge b{font-size:1.4rem}
+}
+</style>
+<style>html{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+
+
+<div class="topbar"><a href="#offer">Lower back locked up after training? <span>Book a spinal decompression session</span></a></div>
+
+<header class="header" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tony Koike, Body Recovery Japan, home">
+      <span class="seal" aria-hidden="true">体</span>
+      <span class="brand-name"><b>Tony Koike</b><small>Body Recovery Japan</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav-item"><a class="nav-btn" href="#meet">About</a></div>
+      <div class="nav-item has-dd">
+        <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Treatments <svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dropdown mega" role="menu">
+          <div><h4>Japanese Chiropractic</h4><a href="#offer">Full-Body Alignment</a><a href="#offer">Hip &amp; Pelvis Alignment</a><a href="#offer">Neck &amp; Upper Back Release</a><a href="#offer">Seitai Bodywork</a></div>
+          <div><h4>Decompression</h4><a href="#offer">Spinal Decompression (Towel Technique)</a><a href="#offer">Lumbar Decompression</a><a href="#offer">Cervical Decompression</a></div>
+          <div><h4>Soft Tissue</h4><a href="#massage">Myofascial Release</a><a href="#massage">Massage Therapy</a><a href="#massage">Wooden Mallet Percussion</a><a href="#massage">Cupping Therapy</a></div>
+          <div class="mega-promo slats-soft"><h5>First session</h5><p>Full-body assessment, alignment and decompression in 45–60 minutes.</p><a class="btn btn-wood" href="#offer">See what's included</a></div>
+          <div class="mega-all"><a href="#treat">View all treatments</a></div>
+        </div>
+      </div>
+      <div class="nav-item has-dd">
+        <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Conditions <svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dropdown mega" role="menu">
+          <div><h4>Spine</h4><a href="#fix">Lower Back Pain</a><a href="#fix">Locked Back</a><a href="#fix">Herniated Discs</a><a href="#fix">Sciatica</a></div>
+          <div><h4>Upper Body</h4><a href="#fix">Neck Pain &amp; Stiffness</a><a href="#fix">Shoulder Tension</a><a href="#fix">Tension Headaches</a><a href="#fix">Cervical Hernia</a></div>
+          <div><h4>Posture &amp; Training</h4><a href="#fix">Uneven Hips / Leg Length</a><a href="#fix">Knee Strain</a><a href="#athletes">Training Injuries</a><a href="#athletes">Muscle Tightness</a></div>
+          <div class="mega-promo"><h5>Work on your feet?</h5><p>Construction and heavy lifting load the spine every day. Most clients are 25 to 60.</p><a class="btn btn-wood" href="#athletes">Care for workers</a></div>
+          <div class="mega-all"><a href="#treat">View all conditions</a></div>
+        </div>
+      </div>
+      <div class="nav-item has-dd">
+        <button class="nav-btn" aria-expanded="false" aria-haspopup="true">New Clients <svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dropdown" role="menu"><a href="#offer">First Session</a><a href="#massage">Massage &amp; Myofascial</a><a href="#athletes">Athletes &amp; Lifters</a><a href="#about">Monthly Maintenance</a><a href="#contact">Book Appointment</a></div>
+      </div>
+      <div class="nav-item has-dd">
+        <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Resources <svg class="chev" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="dropdown" role="menu"><a href="#reviews">Reviews</a><a href="#about">Hours &amp; Location</a><a href="https://www.instagram.com/tonykoikeusa/" target="_blank" rel="noopener">Instagram Videos</a><a href="https://www.youtube.com/watch?v=vhy50NPycMI" target="_blank" rel="noopener">Interview: Breaking Fast</a><a href="#athletes">Online Coaching</a></div>
+      </div>
+      <div class="nav-item"><a class="nav-btn" href="#contact">Contact</a></div>
+    </nav>
+    <div class="header-cta">
+      <label class="lang"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Language</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><select class="js-lang" aria-label="Language"><option value="en">EN</option><option value="pt">PT</option><option value="es">ES</option><option value="ja">日本語</option></select></label>
+      <a class="phone" href="tel:+14077218112"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(407) 721-8112</a>
+      <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Book Appointment</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-top">
+    <a class="brand" href="#top"><span class="seal" aria-hidden="true">体</span><span class="brand-name"><b>Tony Koike</b><small>Body Recovery Japan</small></span></a>
+    <button class="burger" id="drawer-close" aria-label="Close menu" style="display:grid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <a class="d-link" href="#meet">About</a>
+  <details><summary>Treatments</summary><div><a href="#offer">Japanese Chiropractic</a><a href="#offer">Spinal Decompression</a><a href="#offer">Seitai Bodywork</a><a href="#massage">Myofascial Release</a><a href="#massage">Wooden Mallet Percussion</a><a href="#massage">Cupping Therapy</a></div></details>
+  <details><summary>Conditions</summary><div><a href="#fix">Lower Back Pain</a><a href="#fix">Neck &amp; Shoulders</a><a href="#fix">Sciatica &amp; Hernias</a><a href="#fix">Uneven Hips</a><a href="#athletes">Training Injuries</a></div></details>
+  <details><summary>New Clients</summary><div><a href="#offer">First Session</a><a href="#athletes">Athletes &amp; Lifters</a><a href="#about">Monthly Maintenance</a></div></details>
+  <details><summary>Resources</summary><div><a href="#reviews">Reviews</a><a href="#about">Hours &amp; Location</a><a href="https://www.instagram.com/tonykoikeusa/" target="_blank" rel="noopener">Instagram Videos</a><a href="https://www.youtube.com/watch?v=vhy50NPycMI" target="_blank" rel="noopener">Interview</a></div></details>
+  <a class="d-link" href="#contact">Contact</a>
+  <div class="drawer-cta">
+    <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Book Appointment</a>
+    <a class="btn btn-ghost" href="tel:+14077218112">Call (407) 721-8112</a>
+  </div>
+  <label class="lang"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Language</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><select class="js-lang" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option><option value="ja">日本語</option></select></label>
+</div>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hero-kicker">Japanese chiropractic in Orlando, Florida</p>
+      <h1>Move without pain. <em>Train again.</em></h1>
+      <p class="hero-sub">Full-body Japanese chiropractic, spinal decompression and myofascial release in one 45–60 minute session. Not a five-minute neck crack.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wood" href="#offer">Book Your First Session</a>
+        <a class="btn btn-ghost" href="tel:+14077218112"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call Now</a>
+      </div>
+      <p class="hero-trust">English and Português spoken</p>
+    </div>
+    <div class="hero-media">
+      <div class="hero-photo"><img src="img/portrait.jpg" alt="Tony Koike in black scrubs, arms crossed, in front of wood slat panels" width="900" height="1124"></div>
+      <div class="badge b1"><b>5,000+</b><span>Sessions</span></div>
+      <div class="badge b2"><b>19 yrs</b><span>Trained in Japan</span></div>
+      <div class="badge b3"><b>45–60</b><span>Minute sessions</span></div>
+    </div>
+  </div>
+  <div class="stats-strip">
+    <div class="wrap">
+      <ul>
+        <li><b>5,000+</b><span>Treatments, Japan &amp; USA</span></li>
+        <li><b>19 yrs</b><span>Living in Japan</span></li>
+        <li><b>30 yrs</b><span>In bodybuilding</span></li>
+        <li><b>4×</b><span>IFBB Pro Card athlete</span></li>
+        <li><b>50K+</b><span>Followers on Instagram</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section on-paper" id="fix">
+  <div class="wrap">
+    <div class="fix-head">
+      <div><span class="eyebrow">Common pain &amp; conditions</span><h2 class="h2" style="margin-top:.8rem">What we fix</h2></div>
+      <p class="lede">Pain is not a normal part of your routine. Chiropractic aligns the bones; massage releases the muscle. Together they get you moving again.</p>
+    </div>
+    <div class="fix-grid">
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M8 6h8M7 10h10M8 14h8M9 18h6"/></svg></div><h3>Lower back pain</h3><p>A locked lower back after squats, lifting or long days on your feet. Released and realigned.</p><a class="link-arrow" href="#offer">Get relief</a></article>
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="6" r="3"/><path d="M12 9v4M6 15c2-2 10-2 12 0"/></svg></div><h3>Neck &amp; shoulders</h3><p>Stiff neck, knots and tension points built up from stress, screens and heavy training.</p><a class="link-arrow" href="#offer">Get relief</a></article>
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Sciatica &amp; nerve pain</h3><p>Pain shooting down the leg. Decompression takes pressure off the nerve.</p><a class="link-arrow" href="#offer">Get relief</a></article>
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="3" width="10" height="4" rx="1"/><rect x="7" y="10" width="10" height="4" rx="1"/><rect x="7" y="17" width="10" height="4" rx="1"/></svg></div><h3>Herniated discs</h3><p>Lumbar and cervical hernias. Spinal decompression creates space where the spine is compressed.</p><a class="link-arrow" href="#offer">Get relief</a></article>
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v18M16 6v15M5 21h6M13 21h6"/></svg></div><h3>Uneven hips</h3><p>One leg longer than the other puts extra strain on one knee. We measure it on the table and correct it.</p><a class="link-arrow" href="#offer">Get relief</a></article>
+      <article class="fix-card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h3M19 12h3M5 8v8M19 8v8M8 10v4M16 10v4M8 12h8"/></svg></div><h3>Training injuries</h3><p>Tight, shortened muscles lead to injury. Release them and keep training hard.</p><a class="link-arrow" href="#athletes">Get relief</a></article>
+    </div>
+    <div class="treat" id="treat">
+      <div><h3>Everything we treat</h3><p>Not sure where your pain fits? Send a message and Tony will tell you.</p></div>
+      <div class="pills">
+        <a href="#offer">Japanese Chiropractic</a><a href="#offer">Spinal Decompression</a><a href="#offer">Seitai</a><a href="#massage">Myofascial Release</a><a href="#massage">Cupping Therapy</a><a href="#massage">Wooden Mallet Percussion</a><a href="#fix">Locked Back</a><a href="#fix">Cervical Hernia</a><a href="#fix">Sciatic Nerve</a><a href="#fix">Hip Misalignment</a><a href="#fix">Knee Strain</a><a href="#fix">Tension Headaches</a><a href="#athletes">Post-Workout Recovery</a><a href="#athletes">Posture Correction</a><a href="#athletes">Stretching Plans</a><a href="#about">Monthly Maintenance</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section offer dark" id="offer">
+  <div class="wrap offer-grid">
+    <div>
+      <span class="eyebrow">First session</span>
+      <h2 class="h2" style="margin-top:.8rem">Your whole body, one visit.</h2>
+      <div class="offer-big"><b>60</b><span>minutes,<br>full body<small>45–60 MIN · NOT 5</small></span><span class="tag">Japanese method</span></div>
+      <ul class="checks">
+        <li>Posture and leg-length assessment on the table</li>
+        <li>Japanese chiropractic alignment: hips, spine and neck</li>
+        <li>Spinal decompression with the towel technique</li>
+        <li>Myofascial release on your tension points</li>
+        <li>A stretching plan to take home</li>
+      </ul>
+      <p class="offer-note">Many clients come in with pain and come back once a month for maintenance, so the back doesn't lock up again.</p>
+    </div>
+    <div class="spot">
+      <div class="spot-top slats"><span class="seal" aria-hidden="true">整</span><img src="img/portrait.jpg" alt="" width="110" height="110"></div>
+      <div class="spot-body">
+        <h3>Grab your spot</h3>
+        <p>Tony treats every client himself, Monday to Saturday. Send a WhatsApp message with your name and what hurts, and he'll reply with an open time.</p>
+        <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book My First Session</a>
+        <small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Your information stays private.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section meet on-paper" id="meet">
+  <div class="wrap meet-grid">
+    <div class="meet-photo"><img src="img/adjust-room.jpg" alt="Tony Koike adjusting a client's lower back on a treatment table" width="900" height="1200"><span class="kanji" aria-hidden="true">整体</span></div>
+    <div>
+      <span class="eyebrow">Meet Tony Koike</span>
+      <p class="quote">“In one session, <span>I work on the whole body.</span>”</p>
+      <p class="lede">Tony is a Brazilian of Japanese descent who lived in Japan for 19 years. He opened his own gym there, moved into the health field, and saw how much the community needed chiropractic and myofascial work.</p>
+      <p class="lede">He brought that Japanese way of treating people to the U.S.: a full-body session that combines chiropractic for the skeleton, massage therapy for the muscles, and spinal decompression for everyone who trains or works hard.</p>
+      <div class="meet-stats">
+        <div><b>5,000+</b><span>Treatments</span></div>
+        <div><b>19</b><span>Years in Japan</span></div>
+        <div><b>30</b><span>Years training</span></div>
+      </div>
+      <div class="chips">
+        <span>Japanese Chiropractic</span><span>Seitai</span><span>Myofascial Release</span><span>Cupping Therapy</span><span>Online Coaching</span><span class="pro">4× IFBB Pro Card</span>
+      </div>
+      <div class="meet-actions">
+        <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Schedule With Tony</a>
+        <div class="press">
+          <div><small>As seen on</small><b>Breaking Fast</b></div>
+          <div><small>Cover</small><b>START Magazine</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div><span class="eyebrow">Client reviews</span><h2 class="h2" style="margin-top:.8rem">Orlando's Japanese chiropractic</h2></div>
+      <div class="rating"><div><div class="stars" aria-hidden="true">★★★★★</div><small>Live Google reviews will appear here</small></div></div>
+    </div>
+    <div class="rev-track" id="revTrack" tabindex="0" aria-label="Client reviews">
+      <article class="rev"><span class="sample">Sample</span><div class="stars">★★★★★</div><p>“My lower back was locked for weeks. After one session with the towel decompression I could bend down and tie my shoes again.”</p><footer><span class="avatar">M</span><div><b>Marcos R.</b><small>Construction · Orlando</small></div></footer></article>
+      <article class="rev"><span class="sample">Sample</span><div class="stars">★★★★★</div><p>“Not a five-minute visit. He worked on my whole body, found that one leg was shorter and fixed my hips. My knee stopped hurting.”</p><footer><span class="avatar">J</span><div><b>Juliana S.</b><small>Runner</small></div></footer></article>
+      <article class="rev"><span class="sample">Sample</span><div class="stars">★★★★★</div><p>“I train six days a week. Tony released tension points I didn't know I had. I come back every month now for maintenance.”</p><footer><span class="avatar">D</span><div><b>Daniel K.</b><small>Bodybuilder</small></div></footer></article>
+      <article class="rev"><span class="sample">Sample</span><div class="stars">★★★★★</div><p>“I was afraid of chiropractic. He explained everything and it didn't hurt. Sciatica much better after three visits.”</p><footer><span class="avatar">A</span><div><b>Ana P.</b><small>Office worker</small></div></footer></article>
+      <article class="rev"><span class="sample">Sample</span><div class="stars">★★★★★</div><p>“Great to find someone who speaks Portuguese and really knows the body. The wooden mallet therapy is unique.”</p><footer><span class="avatar">R</span><div><b>Rafael T.</b><small>Kissimmee</small></div></footer></article>
+    </div>
+    <div class="rev-foot">
+      <div class="rev-nav"><button type="button" id="revPrev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" id="revNext" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
+      <a class="btn btn-ghost" href="https://www.instagram.com/tonykoikeusa/" target="_blank" rel="noopener" style="color:var(--ink)">See client results on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="section ath dark" id="athletes">
+  <div class="wrap">
+    <div class="ath-grid">
+      <div>
+        <span class="eyebrow">Athletes, lifters &amp; hard workers</span>
+        <h2 class="h2" style="margin-top:.8rem">Built by 30 years under the bar.</h2>
+        <p class="lede" style="margin-top:1.25rem">Every squat with a bar on your back compresses the spine. Construction work does the same. Tony trains too, so he knows what your body goes through and how to get it back.</p>
+        <ul class="checks">
+          <li>Spine compressed from squats</li>
+          <li>Tight, shortened muscles</li>
+          <li>Recurring lower back tension</li>
+          <li>Weak glutes, weak lower back</li>
+        </ul>
+        <div class="statcard"><b>15–20</b><p><strong>Minutes of stretching</strong>Tony's rule for every workout. Your session comes with a plan built for your training.</p></div>
+        <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Book a Recovery Session</a>
+      </div>
+      <div class="ath-photo"><img src="img/mallet-1.jpg" alt="Tony Koike using a wooden mallet for percussion therapy on a client's back" width="900" height="1200"><div class="badge"><b>Percussion</b><span>Wooden mallet therapy</span></div></div>
+    </div>
+    <div class="marquee" aria-label="Who comes to Tony">
+      <p>Who comes to the table</p>
+      <div class="marquee-viewport"><div class="marquee-track">
+        <span>Bodybuilders</span><span>Ironman athletes</span><span>Construction crews</span><span>Runners</span><span>CrossFit</span><span>Office workers</span><span>Weekend warriors</span>
+        <span aria-hidden="true">Bodybuilders</span><span aria-hidden="true">Ironman athletes</span><span aria-hidden="true">Construction crews</span><span aria-hidden="true">Runners</span><span aria-hidden="true">CrossFit</span><span aria-hidden="true">Office workers</span><span aria-hidden="true">Weekend warriors</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <figure><img src="img/adjust-hip.jpg" alt="Hip alignment on the treatment table" width="900" height="1200"><figcaption>Alignment</figcaption></figure>
+  <figure><img src="img/myofascial.jpg" alt="Myofascial release on a client's back" width="900" height="993"><figcaption>Myofascial release</figcaption></figure>
+  <figure><img src="img/mallet-2.jpg" alt="Wooden mallet percussion therapy" width="900" height="1200"><figcaption>Percussion</figcaption></figure>
+</div>
+
+<section class="section on-paper" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">About the practice</span>
+      <h2 class="h2" style="margin-top:.8rem">One practitioner. Every session.</h2>
+      <p class="lede" style="margin-top:1.25rem">Body Recovery Japan is Tony's own practice. There's no assistant handing you off: he does the assessment, the adjustment and the release himself, every time. Clients come for pain and stay for monthly maintenance.</p>
+      <div class="about-tiles">
+        <div class="tile"><b>Mon–Sat</b><span>Open 6 days</span></div>
+        <div class="tile"><b>1:1</b><span>Always with Tony</span></div>
+        <div class="tile"><b>EN · PT</b><span>Languages</span></div>
+      </div>
+      <p class="about-note">Now also seeing clients in South Florida (Pompano Beach). Ask about dates.</p>
+    </div>
+    <div class="hours" id="hoursCard">
+      <h3><span class="seal" aria-hidden="true">日</span>Hours</h3>
+      <dl id="hoursList">
+        <dt data-d="1">Monday</dt><dd data-d="1">11:00 AM – 5:30 PM</dd>
+        <dt data-d="2">Tuesday</dt><dd data-d="2">11:00 AM – 5:30 PM</dd>
+        <dt data-d="3">Wednesday</dt><dd data-d="3">11:00 AM – 5:30 PM</dd>
+        <dt data-d="4">Thursday</dt><dd data-d="4">11:00 AM – 5:30 PM</dd>
+        <dt data-d="5">Friday</dt><dd data-d="5">11:00 AM – 5:30 PM</dd>
+        <dt data-d="6">Saturday</dt><dd data-d="6">11:00 AM – 5:30 PM</dd>
+        <dt data-d="0">Sunday</dt><dd data-d="0" class="closed">Closed</dd>
+      </dl>
+      <span class="open-now" id="openNow"><i></i><span>Orlando time</span></span>
+      <address>6965 Piazza Grande Ave, Unit 207<br>Orlando, FL 32835</address>
+    </div>
+  </div>
+</section>
+
+<section class="section mass on-paper" id="massage" style="padding-top:0">
+  <div class="wrap">
+    <div class="mass-grid">
+      <div class="mass-photo"><img src="img/myofascial.jpg" alt="Tony Koike performing myofascial release" width="900" height="993" style="object-position:30% 50%"><div class="badge"><b>Release</b><span>Massage &amp; myofascial</span></div></div>
+      <div>
+        <span class="eyebrow">Massage therapy</span>
+        <h2 class="h2" style="margin-top:.8rem">Release the knots. Move freely.</h2>
+        <p class="lede" style="margin-top:1.25rem">Stress and heavy training contract the muscle until it can't relax on its own. Those are tension points. Massage therapy and myofascial release take them out, so the alignment holds.</p>
+        <ul class="checks">
+          <li>Myofascial release on tension points</li>
+          <li>Wooden mallet percussion, a Japanese technique</li>
+          <li>Cupping therapy</li>
+          <li>Combined with chiropractic in the same session</li>
+        </ul>
+        <a class="btn btn-wood" href="#offer">Explore Massage Therapy</a>
+      </div>
+    </div>
+    <div class="band slats-band">
+      <div><h3>Stop living with the pain.</h3><p>One full-body session. Tony will tell you exactly what your body needs.</p></div>
+      <div class="band-ctas"><a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn btn-ghost" href="tel:+14077218112">Call (407) 721-8112</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a class="brand" href="#top"><span class="seal" aria-hidden="true">体</span><span class="brand-name" style="color:var(--paper)"><b>Tony Koike</b><small>Body Recovery Japan</small></span></a>
+        <p>Japanese chiropractic, spinal decompression and myofascial release in Orlando, Florida.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/tonykoikeusa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/14077218112" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+          <a href="https://www.youtube.com/watch?v=vhy50NPycMI" target="_blank" rel="noopener" aria-label="YouTube interview"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul><li><a href="#meet">About Tony</a></li><li><a href="#offer">Treatments</a></li><li><a href="#fix">Conditions</a></li><li><a href="#offer">First Session</a></li><li><a href="#reviews">Reviews</a></li></ul>
+      </div>
+      <div>
+        <h4>Visit us</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=6965+Piazza+Grande+Ave+Unit+207+Orlando+FL+32835" target="_blank" rel="noopener">6965 Piazza Grande Ave, Unit 207<br>Orlando, FL 32835</a></li>
+          <li><button type="button" class="copy" data-copy="+1 (407) 721-8112" style="all:unset;cursor:pointer">(407) 721-8112 <span style="color:var(--wood);font-size:.8rem;font-weight:700">Copy</span></button></li>
+          <li><button type="button" class="copy" data-copy="tony_koike@hotmail.com" style="all:unset;cursor:pointer;word-break:break-all">tony_koike@hotmail.com <span style="color:var(--wood);font-size:.8rem;font-weight:700">Copy</span></button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="f-hours"><li><span>Mon – Sat</span><span>11:00 AM – 5:30 PM</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+      </div>
+    </div>
+    <a class="mapcard" href="https://www.google.com/maps/search/?api=1&amp;query=6965+Piazza+Grande+Ave+Unit+207+Orlando+FL+32835" target="_blank" rel="noopener" aria-label="Open the location in Google Maps">
+      <svg class="map" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="1200" height="220" fill="#1C1B19"/>
+        <ellipse cx="840" cy="190" rx="170" ry="60" fill="#22303A"/>
+        <ellipse cx="180" cy="60" rx="90" ry="40" fill="#22303A"/>
+        <rect x="420" y="20" width="120" height="70" fill="#232220"/><rect x="660" y="30" width="90" height="60" fill="#232220"/><rect x="380" y="130" width="150" height="70" fill="#232220"/>
+        <path d="M0 140 C300 120 420 40 700 60 S1100 40 1200 30" stroke="#3A3733" stroke-width="16" fill="none"/>
+        <path d="M250 220 L520 0" stroke="#2F2C29" stroke-width="10" fill="none"/>
+        <path d="M560 220 C600 150 640 120 760 110 S1000 120 1200 140" stroke="#2F2C29" stroke-width="8" fill="none"/>
+        <path d="M940 0 L960 220" stroke="#2F2C29" stroke-width="6" fill="none"/>
+      </svg>
+      <div class="pin"><span>Body Recovery Japan</span><i></i></div>
+      <span class="open">Open in Google Maps</span>
+    </a>
+    <div class="f-bottom">
+      <span>© 2026 Body Recovery Japan, Tony Koike. All rights reserved.</span>
+      <nav><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Back to top</a></nav>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn btn-wood js-book" href="https://wa.me/14077218112" target="_blank" rel="noopener">Book First Session</a>
+  <a class="btn btn-ghost" href="tel:+14077218112">Call</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<style>
+.slats-band::before{background-image:repeating-linear-gradient(180deg,#C17E43 0 9px,#3A2412 9px 13px)}
+.mega-promo.slats-soft{background-image:repeating-linear-gradient(90deg,rgba(184,116,58,.22) 0 6px,transparent 6px 14px)}
+.band{padding-left:calc(clamp(28px,4vw,48px) + 14px)}
+</style>
+
+<script>
+(function(){
+  // Prefilled WhatsApp booking message
+  var I18N = {"pt":{"Lower back locked up after training?":"Lombar travou depois do treino?","Book a spinal decompression session":"Agende uma sessão de descompressão da coluna","About":"Sobre","Treatments":"Tratamentos","Japanese Chiropractic":"Quiropraxia Japonesa","Full-Body Alignment":"Alinhamento do Corpo Inteiro","Hip & Pelvis Alignment":"Alinhamento de Quadril e Pelve","Neck & Upper Back Release":"Liberação de Pescoço e Costas","Seitai Bodywork":"Seitai","Decompression":"Descompressão","Spinal Decompression (Towel Technique)":"Descompressão da Coluna (Técnica da Toalha)","Lumbar Decompression":"Descompressão Lombar","Cervical Decompression":"Descompressão Cervical","Soft Tissue":"Tecidos Moles","Myofascial Release":"Liberação Miofascial","Massage Therapy":"Massoterapia","Wooden Mallet Percussion":"Percussão com Martelo de Madeira","Cupping Therapy":"Ventosaterapia","First session":"Primeira sessão","Full-body assessment, alignment and decompression in 45–60 minutes.":"Avaliação do corpo inteiro, alinhamento e descompressão em 45–60 minutos.","See what's included":"Veja o que está incluso","View all treatments":"Ver todos os tratamentos","Conditions":"Condições","Spine":"Coluna","Lower Back Pain":"Dor Lombar","Locked Back":"Coluna Travada","Herniated Discs":"Hérnia de Disco","Sciatica":"Ciático","Upper Body":"Parte Superior","Neck Pain & Stiffness":"Dor e Rigidez no Pescoço","Shoulder Tension":"Tensão nos Ombros","Tension Headaches":"Dor de Cabeça Tensional","Cervical Hernia":"Hérnia Cervical","Posture & Training":"Postura e Treino","Uneven Hips / Leg Length":"Quadril Desalinhado / Perna Mais Curta","Knee Strain":"Sobrecarga no Joelho","Training Injuries":"Lesões de Treino","Muscle Tightness":"Encurtamento Muscular","Work on your feet?":"Trabalha em pé?","Construction and heavy lifting load the spine every day. Most clients are 25 to 60.":"Construção e carga pesada sobrecarregam a coluna todo dia. A maioria dos clientes tem de 25 a 60 anos.","Care for workers":"Cuidado para quem trabalha pesado","View all conditions":"Ver todas as condições","New Clients":"Novos Clientes","First Session":"Primeira Sessão","Massage & Myofascial":"Massagem e Miofascial","Athletes & Lifters":"Atletas e Praticantes de Musculação","Monthly Maintenance":"Manutenção Mensal","Book Appointment":"Agendar Horário","Resources":"Recursos","Reviews":"Avaliações","Hours & Location":"Horário e Endereço","Instagram Videos":"Vídeos no Instagram","Interview: Breaking Fast":"Entrevista: Breaking Fast","Online Coaching":"Coach Online","Contact":"Contato","Spinal Decompression":"Descompressão da Coluna","Neck & Shoulders":"Pescoço e Ombros","Sciatica & Hernias":"Ciático e Hérnias","Uneven Hips":"Quadril Desalinhado","Interview":"Entrevista","Call (407) 721-8112":"Ligar (407) 721-8112","Japanese chiropractic in Orlando, Florida":"Quiropraxia japonesa em Orlando, Flórida","Move without pain.":"Mova-se sem dor.","Train again.":"Volte a treinar.","Full-body Japanese chiropractic, spinal decompression and myofascial release in one 45–60 minute session. Not a five-minute neck crack.":"Quiropraxia japonesa no corpo inteiro, descompressão da coluna e liberação miofascial em uma sessão de 45–60 minutos. Não é um estalo no pescoço em cinco minutos.","Book Your First Session":"Agende Sua Primeira Sessão","Call Now":"Ligar Agora","English and Português spoken":"Atendimento em português e inglês","Sessions":"Sessões","19 yrs":"19 anos","30 yrs":"30 anos","Trained in Japan":"Formado no Japão","Minute sessions":"Minutos por sessão","Treatments, Japan & USA":"Atendimentos, Japão e EUA","Living in Japan":"Morando no Japão","In bodybuilding":"De musculação","IFBB Pro Card athlete":"Atleta IFBB Pro Card","Followers on Instagram":"Seguidores no Instagram","Common pain & conditions":"Dores e condições comuns","What we fix":"O que tratamos","Pain is not a normal part of your routine. Chiropractic aligns the bones; massage releases the muscle. Together they get you moving again.":"Sentir dor não é normal. A quiropraxia alinha os ossos; a massagem libera o músculo. Juntas, elas fazem você voltar a se mexer.","Lower back pain":"Dor lombar","A locked lower back after squats, lifting or long days on your feet. Released and realigned.":"Lombar travada depois de agachamento, carga ou longos dias em pé. Liberada e realinhada.","Get relief":"Quero alívio","Neck & shoulders":"Pescoço e ombros","Stiff neck, knots and tension points built up from stress, screens and heavy training.":"Pescoço duro, nós e pontos de tensão causados por estresse, telas e treino pesado.","Sciatica & nerve pain":"Ciático e dor nos nervos","Pain shooting down the leg. Decompression takes pressure off the nerve.":"Dor que desce pela perna. A descompressão tira a pressão do nervo.","Herniated discs":"Hérnia de disco","Lumbar and cervical hernias. Spinal decompression creates space where the spine is compressed.":"Hérnias lombares e cervicais. A descompressão abre espaço onde a coluna está comprimida.","Uneven hips":"Quadril desalinhado","One leg longer than the other puts extra strain on one knee. We measure it on the table and correct it.":"Uma perna maior que a outra sobrecarrega um dos joelhos. Medimos na maca e corrigimos.","Training injuries":"Lesões de treino","Tight, shortened muscles lead to injury. Release them and keep training hard.":"Músculo encurtado leva à lesão. Libere e continue treinando pesado.","Everything we treat":"Tudo o que tratamos","Not sure where your pain fits? Send a message and Tony will tell you.":"Não sabe onde sua dor se encaixa? Mande uma mensagem e o Tony responde.","Seitai":"Seitai","Sciatic Nerve":"Nervo Ciático","Hip Misalignment":"Quadril Desalinhado","Post-Workout Recovery":"Recuperação Pós-Treino","Posture Correction":"Correção Postural","Stretching Plans":"Planos de Alongamento","Your whole body, one visit.":"Seu corpo inteiro, uma visita.","minutes,":"minutos,","full body":"corpo inteiro","45–60 MIN · NOT 5":"45–60 MIN · NÃO 5","Japanese method":"Método japonês","Posture and leg-length assessment on the table":"Avaliação de postura e tamanho das pernas na maca","Japanese chiropractic alignment: hips, spine and neck":"Alinhamento com quiropraxia japonesa: quadril, coluna e pescoço","Spinal decompression with the towel technique":"Descompressão da coluna com a técnica da toalha","Myofascial release on your tension points":"Liberação miofascial nos seus pontos de tensão","A stretching plan to take home":"Um plano de alongamento para fazer em casa","Many clients come in with pain and come back once a month for maintenance, so the back doesn't lock up again.":"Muitos clientes chegam com dor e voltam uma vez por mês para manutenção, para a coluna não travar de novo.","Grab your spot":"Garanta seu horário","Tony treats every client himself, Monday to Saturday. Send a WhatsApp message with your name and what hurts, and he'll reply with an open time.":"O Tony atende todos os clientes pessoalmente, de segunda a sábado. Mande uma mensagem no WhatsApp com seu nome e onde dói, e ele responde com um horário livre.","Book My First Session":"Agendar Minha Primeira Sessão","Your information stays private.":"Suas informações ficam em sigilo.","Meet Tony Koike":"Conheça Tony Koike","“In one session,":"“Em uma sessão,","I work on the whole body.":"eu trabalho o corpo inteiro.","”":"”","Tony is a Brazilian of Japanese descent who lived in Japan for 19 years. He opened his own gym there, moved into the health field, and saw how much the community needed chiropractic and myofascial work.":"Tony é brasileiro, descendente de japoneses, e morou 19 anos no Japão. Lá abriu a própria academia, entrou na área da saúde e viu o quanto a comunidade precisava de quiropraxia e liberação miofascial.","He brought that Japanese way of treating people to the U.S.: a full-body session that combines chiropractic for the skeleton, massage therapy for the muscles, and spinal decompression for everyone who trains or works hard.":"Ele trouxe esse jeito japonês de atender para os EUA: uma sessão de corpo inteiro que combina quiropraxia para o esqueleto, massoterapia para os músculos e descompressão da coluna para quem treina ou trabalha pesado.","Years in Japan":"Anos no Japão","Years training":"Anos de treino","Schedule With Tony":"Agendar com o Tony","As seen on":"Visto em","Cover":"Capa","Client reviews":"Avaliações de clientes","Orlando's Japanese chiropractic":"A quiropraxia japonesa de Orlando","Live Google reviews will appear here":"As avaliações do Google aparecerão aqui","Sample":"Exemplo","“My lower back was locked for weeks. After one session with the towel decompression I could bend down and tie my shoes again.”":"“Minha lombar estava travada há semanas. Depois de uma sessão com a descompressão da toalha, consegui me abaixar e amarrar o tênis de novo.”","Construction · Orlando":"Construção · Orlando","“Not a five-minute visit. He worked on my whole body, found that one leg was shorter and fixed my hips. My knee stopped hurting.”":"“Não é consulta de cinco minutos. Ele trabalhou meu corpo inteiro, viu que uma perna era mais curta e corrigiu meu quadril. Meu joelho parou de doer.”","Runner":"Corredora","“I train six days a week. Tony released tension points I didn't know I had. I come back every month now for maintenance.”":"“Treino seis dias por semana. O Tony liberou pontos de tensão que eu nem sabia que tinha. Agora volto todo mês para manutenção.”","Bodybuilder":"Fisiculturista","“I was afraid of chiropractic. He explained everything and it didn't hurt. Sciatica much better after three visits.”":"“Eu tinha medo de quiropraxia. Ele explicou tudo e não doeu. O ciático melhorou muito depois de três visitas.”","Office worker":"Trabalha em escritório","“Great to find someone who speaks Portuguese and really knows the body. The wooden mallet therapy is unique.”":"“Ótimo encontrar alguém que fala português e entende de verdade do corpo. A terapia com o martelo de madeira é única.”","See client results on Instagram":"Veja resultados no Instagram","Athletes, lifters & hard workers":"Atletas, praticantes de musculação e trabalhadores","Built by 30 years under the bar.":"30 anos debaixo da barra.","Every squat with a bar on your back compresses the spine. Construction work does the same. Tony trains too, so he knows what your body goes through and how to get it back.":"Todo agachamento com a barra nas costas comprime a coluna. O trabalho na construção também. O Tony também treina, então sabe o que seu corpo enfrenta e como recuperá-lo.","Spine compressed from squats":"Coluna comprimida pelo agachamento","Tight, shortened muscles":"Músculos encurtados","Recurring lower back tension":"Tensão lombar que sempre volta","Weak glutes, weak lower back":"Glúteo fraco, lombar fraca","Minutes of stretching":"Minutos de alongamento","Tony's rule for every workout. Your session comes with a plan built for your training.":"A regra do Tony para todo treino. Sua sessão vem com um plano feito para o seu treino.","Book a Recovery Session":"Agendar Sessão de Recuperação","Percussion":"Percussão","Wooden mallet therapy":"Terapia com martelo de madeira","Who comes to the table":"Quem deita na maca","Bodybuilders":"Fisiculturistas","Ironman athletes":"Atletas de Ironman","Construction crews":"Equipes de construção","Runners":"Corredores","Office workers":"Trabalhadores de escritório","Weekend warriors":"Atletas de fim de semana","Alignment":"Alinhamento","Myofascial release":"Liberação miofascial","About the practice":"Sobre o consultório","One practitioner. Every session.":"Um profissional. Em toda sessão.","Body Recovery Japan is Tony's own practice. There's no assistant handing you off: he does the assessment, the adjustment and the release himself, every time. Clients come for pain and stay for monthly maintenance.":"A Body Recovery Japan é o consultório do próprio Tony. Não tem assistente: ele faz a avaliação, o ajuste e a liberação pessoalmente, todas as vezes. Os clientes chegam pela dor e ficam pela manutenção mensal.","Mon–Sat":"Seg–Sáb","Open 6 days":"Aberto 6 dias","Always with Tony":"Sempre com o Tony","Languages":"Idiomas","Now also seeing clients in South Florida (Pompano Beach). Ask about dates.":"Agora também atendendo no sul da Flórida (Pompano Beach). Pergunte as datas.","Hours":"Horário","Monday":"Segunda","Tuesday":"Terça","Wednesday":"Quarta","Thursday":"Quinta","Friday":"Sexta","Saturday":"Sábado","Sunday":"Domingo","Closed":"Fechado","11:00 AM – 5:30 PM":"11h – 17h30","Closed now · Orlando time":"Fechado agora · horário de Orlando","Open now · Orlando time":"Aberto agora · horário de Orlando","Orlando time":"Horário de Orlando","Release":"Liberação","Massage & myofascial":"Massagem e miofascial","Massage therapy":"Massoterapia","Release the knots. Move freely.":"Solte os nós. Mova-se livre.","Stress and heavy training contract the muscle until it can't relax on its own. Those are tension points. Massage therapy and myofascial release take them out, so the alignment holds.":"Estresse e treino pesado contraem o músculo até ele não conseguir relaxar sozinho. Esses são os pontos de tensão. A massoterapia e a liberação miofascial tiram esses pontos, e o alinhamento se mantém.","Myofascial release on tension points":"Liberação miofascial nos pontos de tensão","Wooden mallet percussion, a Japanese technique":"Percussão com martelo de madeira, uma técnica japonesa","Cupping therapy":"Ventosaterapia","Combined with chiropractic in the same session":"Combinada com quiropraxia na mesma sessão","Explore Massage Therapy":"Conheça a Massoterapia","Stop living with the pain.":"Pare de conviver com a dor.","One full-body session. Tony will tell you exactly what your body needs.":"Uma sessão de corpo inteiro. O Tony vai dizer exatamente o que seu corpo precisa.","Book on WhatsApp":"Agendar pelo WhatsApp","Japanese chiropractic, spinal decompression and myofascial release in Orlando, Florida.":"Quiropraxia japonesa, descompressão da coluna e liberação miofascial em Orlando, Flórida.","Quick links":"Links rápidos","About Tony":"Sobre o Tony","Visit us":"Visite-nos","Copy":"Copiar","Mon – Sat":"Seg – Sáb","Open in Google Maps":"Abrir no Google Maps","© 2026 Body Recovery Japan, Tony Koike. All rights reserved.":"© 2026 Body Recovery Japan, Tony Koike. Todos os direitos reservados.","Privacy":"Privacidade","Terms":"Termos","Back to top":"Voltar ao topo","Book First Session":"Agendar 1ª Sessão","Call":"Ligar","Open menu":"Abrir menu","Close menu":"Fechar menu","Previous review":"Avaliação anterior","Next review":"Próxima avaliação","Tony Koike in black scrubs, arms crossed, in front of wood slat panels":"Tony Koike de jaleco preto, braços cruzados, em frente a painéis de madeira","Tony Koike adjusting a client's lower back on a treatment table":"Tony Koike ajustando a lombar de um cliente na maca","Tony Koike using a wooden mallet for percussion therapy on a client's back":"Tony Koike usando o martelo de madeira nas costas de um cliente","Who comes to Tony":"Quem procura o Tony","Hip alignment on the treatment table":"Alinhamento do quadril na maca","Myofascial release on a client's back":"Liberação miofascial nas costas de um cliente","Wooden mallet percussion therapy":"Terapia de percussão com martelo de madeira","Tony Koike performing myofascial release":"Tony Koike fazendo liberação miofascial","YouTube interview":"Entrevista no YouTube","Open the location in Google Maps":"Abrir o endereço no Google Maps","Copied: ":"Copiado: "},"es":{"Lower back locked up after training?":"¿Se te bloqueó la espalda baja después de entrenar?","Book a spinal decompression session":"Reserva una sesión de descompresión de columna","About":"Nosotros","Treatments":"Tratamientos","Japanese Chiropractic":"Quiropráctica Japonesa","Full-Body Alignment":"Alineación de Cuerpo Completo","Hip & Pelvis Alignment":"Alineación de Cadera y Pelvis","Neck & Upper Back Release":"Liberación de Cuello y Espalda Alta","Seitai Bodywork":"Seitai","Decompression":"Descompresión","Spinal Decompression (Towel Technique)":"Descompresión de Columna (Técnica de la Toalla)","Lumbar Decompression":"Descompresión Lumbar","Cervical Decompression":"Descompresión Cervical","Soft Tissue":"Tejidos Blandos","Myofascial Release":"Liberación Miofascial","Massage Therapy":"Masoterapia","Wooden Mallet Percussion":"Percusión con Mazo de Madera","Cupping Therapy":"Terapia con Ventosas","First session":"Primera sesión","Full-body assessment, alignment and decompression in 45–60 minutes.":"Evaluación de cuerpo completo, alineación y descompresión en 45–60 minutos.","See what's included":"Mira lo que incluye","View all treatments":"Ver todos los tratamientos","Conditions":"Condiciones","Spine":"Columna","Lower Back Pain":"Dolor Lumbar","Locked Back":"Espalda Bloqueada","Herniated Discs":"Hernias de Disco","Sciatica":"Ciática","Upper Body":"Tren Superior","Neck Pain & Stiffness":"Dolor y Rigidez de Cuello","Shoulder Tension":"Tensión en los Hombros","Tension Headaches":"Dolor de Cabeza Tensional","Cervical Hernia":"Hernia Cervical","Posture & Training":"Postura y Entrenamiento","Uneven Hips / Leg Length":"Cadera Desalineada / Pierna Más Corta","Knee Strain":"Sobrecarga de Rodilla","Training Injuries":"Lesiones de Entrenamiento","Muscle Tightness":"Acortamiento Muscular","Work on your feet?":"¿Trabajas de pie?","Construction and heavy lifting load the spine every day. Most clients are 25 to 60.":"La construcción y cargar peso sobrecargan la columna todos los días. La mayoría de los clientes tiene entre 25 y 60 años.","Care for workers":"Cuidado para trabajadores","View all conditions":"Ver todas las condiciones","New Clients":"Nuevos Clientes","First Session":"Primera Sesión","Massage & Myofascial":"Masaje y Miofascial","Athletes & Lifters":"Atletas y Levantadores","Monthly Maintenance":"Mantenimiento Mensual","Book Appointment":"Reservar Cita","Resources":"Recursos","Reviews":"Reseñas","Hours & Location":"Horario y Ubicación","Instagram Videos":"Videos en Instagram","Interview: Breaking Fast":"Entrevista: Breaking Fast","Online Coaching":"Coaching Online","Contact":"Contacto","Spinal Decompression":"Descompresión de Columna","Neck & Shoulders":"Cuello y Hombros","Sciatica & Hernias":"Ciática y Hernias","Uneven Hips":"Cadera Desalineada","Interview":"Entrevista","Call (407) 721-8112":"Llamar (407) 721-8112","Japanese chiropractic in Orlando, Florida":"Quiropráctica japonesa en Orlando, Florida","Move without pain.":"Muévete sin dolor.","Train again.":"Vuelve a entrenar.","Full-body Japanese chiropractic, spinal decompression and myofascial release in one 45–60 minute session. Not a five-minute neck crack.":"Quiropráctica japonesa de cuerpo completo, descompresión de columna y liberación miofascial en una sesión de 45–60 minutos. No un crujido de cuello de cinco minutos.","Book Your First Session":"Reserva Tu Primera Sesión","Call Now":"Llamar Ahora","English and Português spoken":"Se habla inglés y portugués","Sessions":"Sesiones","19 yrs":"19 años","30 yrs":"30 años","Trained in Japan":"Formado en Japón","Minute sessions":"Minutos por sesión","Treatments, Japan & USA":"Tratamientos, Japón y EE. UU.","Living in Japan":"Viviendo en Japón","In bodybuilding":"En fisicoculturismo","IFBB Pro Card athlete":"Atleta IFBB Pro Card","Followers on Instagram":"Seguidores en Instagram","Common pain & conditions":"Dolores y condiciones comunes","What we fix":"Lo que tratamos","Pain is not a normal part of your routine. Chiropractic aligns the bones; massage releases the muscle. Together they get you moving again.":"El dolor no es parte normal de tu rutina. La quiropráctica alinea los huesos; el masaje libera el músculo. Juntos te devuelven el movimiento.","Lower back pain":"Dolor lumbar","A locked lower back after squats, lifting or long days on your feet. Released and realigned.":"Espalda baja bloqueada tras sentadillas, cargar peso o largas jornadas de pie. Liberada y realineada.","Get relief":"Quiero alivio","Neck & shoulders":"Cuello y hombros","Stiff neck, knots and tension points built up from stress, screens and heavy training.":"Cuello rígido, nudos y puntos de tensión por estrés, pantallas y entrenamiento intenso.","Sciatica & nerve pain":"Ciática y dolor de nervio","Pain shooting down the leg. Decompression takes pressure off the nerve.":"Dolor que baja por la pierna. La descompresión quita la presión del nervio.","Herniated discs":"Hernias de disco","Lumbar and cervical hernias. Spinal decompression creates space where the spine is compressed.":"Hernias lumbares y cervicales. La descompresión crea espacio donde la columna está comprimida.","Uneven hips":"Cadera desalineada","One leg longer than the other puts extra strain on one knee. We measure it on the table and correct it.":"Una pierna más larga que la otra sobrecarga una rodilla. La medimos en la camilla y la corregimos.","Training injuries":"Lesiones de entrenamiento","Tight, shortened muscles lead to injury. Release them and keep training hard.":"Los músculos acortados llevan a lesiones. Libéralos y sigue entrenando fuerte.","Everything we treat":"Todo lo que tratamos","Not sure where your pain fits? Send a message and Tony will tell you.":"¿No sabes dónde encaja tu dolor? Envía un mensaje y Tony te dirá.","Seitai":"Seitai","Sciatic Nerve":"Nervio Ciático","Hip Misalignment":"Cadera Desalineada","Post-Workout Recovery":"Recuperación Post-Entreno","Posture Correction":"Corrección Postural","Stretching Plans":"Planes de Estiramiento","Your whole body, one visit.":"Todo tu cuerpo, una visita.","minutes,":"minutos,","full body":"cuerpo completo","45–60 MIN · NOT 5":"45–60 MIN · NO 5","Japanese method":"Método japonés","Posture and leg-length assessment on the table":"Evaluación de postura y largo de piernas en la camilla","Japanese chiropractic alignment: hips, spine and neck":"Alineación con quiropráctica japonesa: cadera, columna y cuello","Spinal decompression with the towel technique":"Descompresión de columna con la técnica de la toalla","Myofascial release on your tension points":"Liberación miofascial en tus puntos de tensión","A stretching plan to take home":"Un plan de estiramientos para casa","Many clients come in with pain and come back once a month for maintenance, so the back doesn't lock up again.":"Muchos clientes llegan con dolor y vuelven una vez al mes para mantenimiento, para que la espalda no se bloquee de nuevo.","Grab your spot":"Reserva tu lugar","Tony treats every client himself, Monday to Saturday. Send a WhatsApp message with your name and what hurts, and he'll reply with an open time.":"Tony atiende a cada cliente personalmente, de lunes a sábado. Envía un WhatsApp con tu nombre y qué te duele, y te responderá con un horario disponible.","Book My First Session":"Reservar Mi Primera Sesión","Your information stays private.":"Tu información es privada.","Meet Tony Koike":"Conoce a Tony Koike","“In one session,":"“En una sesión,","I work on the whole body.":"trabajo todo el cuerpo.","”":"”","Tony is a Brazilian of Japanese descent who lived in Japan for 19 years. He opened his own gym there, moved into the health field, and saw how much the community needed chiropractic and myofascial work.":"Tony es brasileño de ascendencia japonesa y vivió 19 años en Japón. Allí abrió su propio gimnasio, entró al área de la salud y vio cuánto necesitaba la comunidad la quiropráctica y la liberación miofascial.","He brought that Japanese way of treating people to the U.S.: a full-body session that combines chiropractic for the skeleton, massage therapy for the muscles, and spinal decompression for everyone who trains or works hard.":"Trajo esa forma japonesa de tratar a las personas a EE. UU.: una sesión de cuerpo completo que combina quiropráctica para el esqueleto, masoterapia para los músculos y descompresión de columna para quien entrena o trabaja duro.","Years in Japan":"Años en Japón","Years training":"Años entrenando","Schedule With Tony":"Agendar con Tony","As seen on":"Visto en","Cover":"Portada","Client reviews":"Reseñas de clientes","Orlando's Japanese chiropractic":"La quiropráctica japonesa de Orlando","Live Google reviews will appear here":"Aquí aparecerán las reseñas de Google","Sample":"Ejemplo","“My lower back was locked for weeks. After one session with the towel decompression I could bend down and tie my shoes again.”":"“Tenía la espalda baja bloqueada desde hacía semanas. Tras una sesión con la descompresión de la toalla pude agacharme y atarme los zapatos otra vez.”","Construction · Orlando":"Construcción · Orlando","“Not a five-minute visit. He worked on my whole body, found that one leg was shorter and fixed my hips. My knee stopped hurting.”":"“No es una visita de cinco minutos. Trabajó todo mi cuerpo, vio que una pierna era más corta y corrigió mi cadera. Mi rodilla dejó de doler.”","Runner":"Corredora","“I train six days a week. Tony released tension points I didn't know I had. I come back every month now for maintenance.”":"“Entreno seis días a la semana. Tony liberó puntos de tensión que no sabía que tenía. Ahora vuelvo cada mes para mantenimiento.”","Bodybuilder":"Fisicoculturista","“I was afraid of chiropractic. He explained everything and it didn't hurt. Sciatica much better after three visits.”":"“Tenía miedo de la quiropráctica. Me explicó todo y no dolió. La ciática mejoró mucho después de tres visitas.”","Office worker":"Oficinista","“Great to find someone who speaks Portuguese and really knows the body. The wooden mallet therapy is unique.”":"“Qué bueno encontrar a alguien que habla portugués y realmente conoce el cuerpo. La terapia con mazo de madera es única.”","See client results on Instagram":"Mira los resultados en Instagram","Athletes, lifters & hard workers":"Atletas, levantadores y trabajadores","Built by 30 years under the bar.":"30 años bajo la barra.","Every squat with a bar on your back compresses the spine. Construction work does the same. Tony trains too, so he knows what your body goes through and how to get it back.":"Cada sentadilla con la barra en la espalda comprime la columna. El trabajo de construcción también. Tony también entrena, así que sabe lo que pasa tu cuerpo y cómo recuperarlo.","Spine compressed from squats":"Columna comprimida por sentadillas","Tight, shortened muscles":"Músculos acortados","Recurring lower back tension":"Tensión lumbar recurrente","Weak glutes, weak lower back":"Glúteos débiles, lumbar débil","Minutes of stretching":"Minutos de estiramiento","Tony's rule for every workout. Your session comes with a plan built for your training.":"La regla de Tony para cada entrenamiento. Tu sesión incluye un plan hecho para tu entrenamiento.","Book a Recovery Session":"Reservar Sesión de Recuperación","Percussion":"Percusión","Wooden mallet therapy":"Terapia con mazo de madera","Who comes to the table":"Quién viene a la camilla","Bodybuilders":"Fisicoculturistas","Ironman athletes":"Atletas de Ironman","Construction crews":"Equipos de construcción","Runners":"Corredores","Office workers":"Oficinistas","Weekend warriors":"Deportistas de fin de semana","Alignment":"Alineación","Myofascial release":"Liberación miofascial","About the practice":"Sobre la consulta","One practitioner. Every session.":"Un profesional. En cada sesión.","Body Recovery Japan is Tony's own practice. There's no assistant handing you off: he does the assessment, the adjustment and the release himself, every time. Clients come for pain and stay for monthly maintenance.":"Body Recovery Japan es la consulta propia de Tony. No hay asistentes: él hace la evaluación, el ajuste y la liberación personalmente, siempre. Los clientes llegan por el dolor y se quedan por el mantenimiento mensual.","Mon–Sat":"Lun–Sáb","Open 6 days":"Abierto 6 días","Always with Tony":"Siempre con Tony","Languages":"Idiomas","Now also seeing clients in South Florida (Pompano Beach). Ask about dates.":"Ahora también atendiendo en el sur de Florida (Pompano Beach). Pregunta por las fechas.","Hours":"Horario","Monday":"Lunes","Tuesday":"Martes","Wednesday":"Miércoles","Thursday":"Jueves","Friday":"Viernes","Saturday":"Sábado","Sunday":"Domingo","Closed":"Cerrado","11:00 AM – 5:30 PM":"11:00 – 17:30","Closed now · Orlando time":"Cerrado ahora · hora de Orlando","Open now · Orlando time":"Abierto ahora · hora de Orlando","Orlando time":"Hora de Orlando","Release":"Liberación","Massage & myofascial":"Masaje y miofascial","Massage therapy":"Masoterapia","Release the knots. Move freely.":"Suelta los nudos. Muévete libre.","Stress and heavy training contract the muscle until it can't relax on its own. Those are tension points. Massage therapy and myofascial release take them out, so the alignment holds.":"El estrés y el entrenamiento intenso contraen el músculo hasta que no puede relajarse solo. Esos son los puntos de tensión. La masoterapia y la liberación miofascial los eliminan para que la alineación se mantenga.","Myofascial release on tension points":"Liberación miofascial en puntos de tensión","Wooden mallet percussion, a Japanese technique":"Percusión con mazo de madera, una técnica japonesa","Cupping therapy":"Terapia con ventosas","Combined with chiropractic in the same session":"Combinada con quiropráctica en la misma sesión","Explore Massage Therapy":"Conoce la Masoterapia","Stop living with the pain.":"Deja de vivir con dolor.","One full-body session. Tony will tell you exactly what your body needs.":"Una sesión de cuerpo completo. Tony te dirá exactamente lo que tu cuerpo necesita.","Book on WhatsApp":"Reservar por WhatsApp","Japanese chiropractic, spinal decompression and myofascial release in Orlando, Florida.":"Quiropráctica japonesa, descompresión de columna y liberación miofascial en Orlando, Florida.","Quick links":"Enlaces rápidos","About Tony":"Sobre Tony","Visit us":"Visítanos","Copy":"Copiar","Mon – Sat":"Lun – Sáb","Open in Google Maps":"Abrir en Google Maps","© 2026 Body Recovery Japan, Tony Koike. All rights reserved.":"© 2026 Body Recovery Japan, Tony Koike. Todos los derechos reservados.","Privacy":"Privacidad","Terms":"Términos","Back to top":"Volver arriba","Book First Session":"Reservar 1ª Sesión","Call":"Llamar","Open menu":"Abrir menú","Close menu":"Cerrar menú","Previous review":"Reseña anterior","Next review":"Siguiente reseña","Tony Koike in black scrubs, arms crossed, in front of wood slat panels":"Tony Koike con uniforme negro, brazos cruzados, frente a paneles de madera","Tony Koike adjusting a client's lower back on a treatment table":"Tony Koike ajustando la espalda baja de un cliente en la camilla","Tony Koike using a wooden mallet for percussion therapy on a client's back":"Tony Koike usando el mazo de madera en la espalda de un cliente","Who comes to Tony":"Quién visita a Tony","Hip alignment on the treatment table":"Alineación de cadera en la camilla","Myofascial release on a client's back":"Liberación miofascial en la espalda de un cliente","Wooden mallet percussion therapy":"Terapia de percusión con mazo de madera","Tony Koike performing myofascial release":"Tony Koike realizando liberación miofascial","YouTube interview":"Entrevista en YouTube","Open the location in Google Maps":"Abrir la ubicación en Google Maps","Copied: ":"Copiado: "},"ja":{"Lower back locked up after training?":"トレーニング後に腰が固まっていませんか？","Book a spinal decompression session":"脊椎デコンプレッションを予約","About":"プロフィール","Treatments":"施術メニュー","Japanese Chiropractic":"日本式カイロプラクティック","Full-Body Alignment":"全身調整","Hip & Pelvis Alignment":"骨盤・股関節調整","Neck & Upper Back Release":"首・背中上部のリリース","Seitai Bodywork":"整体","Decompression":"デコンプレッション","Spinal Decompression (Towel Technique)":"脊椎デコンプレッション（タオル技法）","Lumbar Decompression":"腰椎デコンプレッション","Cervical Decompression":"頸椎デコンプレッション","Soft Tissue":"筋肉・軟部組織","Myofascial Release":"筋膜リリース","Massage Therapy":"マッサージセラピー","Wooden Mallet Percussion":"木槌パーカッション","Cupping Therapy":"カッピング","First session":"初回セッション","Full-body assessment, alignment and decompression in 45–60 minutes.":"全身チェック、調整、デコンプレッションを45〜60分で。","See what's included":"内容を見る","View all treatments":"すべての施術を見る","Conditions":"症状","Spine":"背骨","Lower Back Pain":"腰痛","Locked Back":"ぎっくり腰","Herniated Discs":"椎間板ヘルニア","Sciatica":"坐骨神経痛","Upper Body":"上半身","Neck Pain & Stiffness":"首の痛み・こり","Shoulder Tension":"肩こり","Tension Headaches":"緊張型頭痛","Cervical Hernia":"頸椎ヘルニア","Posture & Training":"姿勢・トレーニング","Uneven Hips / Leg Length":"骨盤のゆがみ・脚長差","Knee Strain":"膝の負担","Training Injuries":"トレーニングのケガ","Muscle Tightness":"筋肉の張り","Work on your feet?":"立ち仕事ですか？","Construction and heavy lifting load the spine every day. Most clients are 25 to 60.":"建設業や重い物の運搬は毎日背骨に負担をかけます。お客様の多くは25〜60歳です。","Care for workers":"働く人のケア","View all conditions":"すべての症状を見る","New Clients":"初めての方","First Session":"初回セッション","Massage & Myofascial":"マッサージ・筋膜","Athletes & Lifters":"アスリート・トレーニー","Monthly Maintenance":"月1回のメンテナンス","Book Appointment":"予約する","Resources":"情報","Reviews":"口コミ","Hours & Location":"営業時間・アクセス","Instagram Videos":"Instagram動画","Interview: Breaking Fast":"インタビュー：Breaking Fast","Online Coaching":"オンラインコーチング","Contact":"お問い合わせ","Spinal Decompression":"脊椎デコンプレッション","Neck & Shoulders":"首・肩","Sciatica & Hernias":"坐骨神経痛・ヘルニア","Uneven Hips":"骨盤のゆがみ","Interview":"インタビュー","Call (407) 721-8112":"電話 (407) 721-8112","Japanese chiropractic in Orlando, Florida":"フロリダ州オーランドの日本式カイロプラクティック","Move without pain.":"痛みなく動く。","Train again.":"また鍛えよう。","Full-body Japanese chiropractic, spinal decompression and myofascial release in one 45–60 minute session. Not a five-minute neck crack.":"日本式の全身カイロプラクティック、脊椎デコンプレッション、筋膜リリースを1回45〜60分で。5分で首を鳴らすだけの施術ではありません。","Book Your First Session":"初回セッションを予約","Call Now":"今すぐ電話","English and Português spoken":"英語・ポルトガル語対応","Sessions":"施術実績","19 yrs":"19年","30 yrs":"30年","Trained in Japan":"日本で習得","Minute sessions":"分のセッション","Treatments, Japan & USA":"施術実績（日本・米国）","Living in Japan":"日本在住","In bodybuilding":"ボディビル歴","IFBB Pro Card athlete":"IFBBプロカード選手","Followers on Instagram":"Instagramフォロワー","Common pain & conditions":"よくある痛み・症状","What we fix":"改善できること","Pain is not a normal part of your routine. Chiropractic aligns the bones; massage releases the muscle. Together they get you moving again.":"痛みは日常の当たり前ではありません。カイロプラクティックが骨格を整え、マッサージが筋肉をほぐします。両方で再び動ける体に。","Lower back pain":"腰痛","A locked lower back after squats, lifting or long days on your feet. Released and realigned.":"スクワットや重い物、長時間の立ち仕事で固まった腰を、ほぐして整えます。","Get relief":"施術を受ける","Neck & shoulders":"首・肩","Stiff neck, knots and tension points built up from stress, screens and heavy training.":"ストレス、スマホ・PC、ハードなトレーニングで溜まった首のこりや緊張。","Sciatica & nerve pain":"坐骨神経痛・神経痛","Pain shooting down the leg. Decompression takes pressure off the nerve.":"脚に走る痛み。デコンプレッションで神経への圧迫を和らげます。","Herniated discs":"椎間板ヘルニア","Lumbar and cervical hernias. Spinal decompression creates space where the spine is compressed.":"腰椎・頸椎ヘルニア。圧迫された背骨にデコンプレッションで空間をつくります。","Uneven hips":"骨盤のゆがみ","One leg longer than the other puts extra strain on one knee. We measure it on the table and correct it.":"脚の長さの差は片膝に負担をかけます。施術台で測定し、整えます。","Training injuries":"トレーニングのケガ","Tight, shortened muscles lead to injury. Release them and keep training hard.":"硬く縮んだ筋肉はケガのもと。ほぐして、ハードに鍛え続けましょう。","Everything we treat":"施術対象一覧","Not sure where your pain fits? Send a message and Tony will tell you.":"どれに当てはまるか分からない場合は、メッセージを送ればTonyがお答えします。","Seitai":"整体","Sciatic Nerve":"坐骨神経","Hip Misalignment":"骨盤のゆがみ","Post-Workout Recovery":"トレーニング後のリカバリー","Posture Correction":"姿勢矯正","Stretching Plans":"ストレッチプラン","Your whole body, one visit.":"全身を、1回で。","minutes,":"分、","full body":"全身","45–60 MIN · NOT 5":"45〜60分・5分ではない","Japanese method":"日本式","Posture and leg-length assessment on the table":"施術台での姿勢・脚長差チェック","Japanese chiropractic alignment: hips, spine and neck":"日本式カイロプラクティック調整：骨盤・背骨・首","Spinal decompression with the towel technique":"タオル技法による脊椎デコンプレッション","Myofascial release on your tension points":"緊張ポイントへの筋膜リリース","A stretching plan to take home":"自宅でできるストレッチプラン","Many clients come in with pain and come back once a month for maintenance, so the back doesn't lock up again.":"多くのお客様が痛みで来院し、再び固まらないよう月1回メンテナンスに通っています。","Grab your spot":"ご予約はこちら","Tony treats every client himself, Monday to Saturday. Send a WhatsApp message with your name and what hurts, and he'll reply with an open time.":"月〜土、Tonyがすべてのお客様を直接担当します。お名前と痛む場所をWhatsAppで送っていただければ、空き時間をご案内します。","Book My First Session":"初回セッションを予約","Your information stays private.":"個人情報は守られます。","Meet Tony Koike":"Tony Koikeについて","“In one session,":"「1回のセッションで、","I work on the whole body.":"全身を整えます。","”":"」","Tony is a Brazilian of Japanese descent who lived in Japan for 19 years. He opened his own gym there, moved into the health field, and saw how much the community needed chiropractic and myofascial work.":"Tonyは日系ブラジル人で、日本に19年間住んでいました。日本で自身のジムを開き、健康の分野へ進み、地域にカイロプラクティックと筋膜リリースがどれほど必要かを実感しました。","He brought that Japanese way of treating people to the U.S.: a full-body session that combines chiropractic for the skeleton, massage therapy for the muscles, and spinal decompression for everyone who trains or works hard.":"その日本式の施術をアメリカへ。骨格にはカイロプラクティック、筋肉にはマッサージ、そして鍛える人・体を使って働く人には脊椎デコンプレッションを組み合わせた全身セッションです。","Years in Japan":"日本在住年数","Years training":"トレーニング歴","Schedule With Tony":"Tonyに予約する","As seen on":"出演","Cover":"表紙","Client reviews":"お客様の声","Orlando's Japanese chiropractic":"オーランドの日本式カイロプラクティック","Live Google reviews will appear here":"Googleの口コミがここに表示されます","Sample":"サンプル","“My lower back was locked for weeks. After one session with the towel decompression I could bend down and tie my shoes again.”":"「何週間も腰が固まっていました。タオルのデコンプレッションを1回受けただけで、また靴ひもを結べるようになりました。」","Construction · Orlando":"建設業・オーランド","“Not a five-minute visit. He worked on my whole body, found that one leg was shorter and fixed my hips. My knee stopped hurting.”":"「5分で終わる施術ではありません。全身を診て片脚が短いことを見つけ、骨盤を整えてくれました。膝の痛みが消えました。」","Runner":"ランナー","“I train six days a week. Tony released tension points I didn't know I had. I come back every month now for maintenance.”":"「週6日トレーニングしています。自分でも気づかなかった緊張ポイントをほぐしてもらいました。今は毎月メンテナンスに通っています。」","Bodybuilder":"ボディビルダー","“I was afraid of chiropractic. He explained everything and it didn't hurt. Sciatica much better after three visits.”":"「カイロプラクティックが怖かったのですが、丁寧に説明してくれて痛みもありませんでした。3回で坐骨神経痛がかなり楽になりました。」","Office worker":"会社員","“Great to find someone who speaks Portuguese and really knows the body. The wooden mallet therapy is unique.”":"「ポルトガル語が通じて、体を本当に分かっている人に出会えました。木槌の施術は唯一無二です。」","See client results on Instagram":"Instagramで施術例を見る","Athletes, lifters & hard workers":"アスリート、トレーニー、体を使って働く人へ","Built by 30 years under the bar.":"バーベルと歩んだ30年。","Every squat with a bar on your back compresses the spine. Construction work does the same. Tony trains too, so he knows what your body goes through and how to get it back.":"バーベルを背負ったスクワットは背骨を圧迫します。建設の仕事も同じです。Tony自身も鍛えているから、体に何が起きているか、どう戻すかを知っています。","Spine compressed from squats":"スクワットによる背骨の圧迫","Tight, shortened muscles":"硬く縮んだ筋肉","Recurring lower back tension":"繰り返す腰の張り","Weak glutes, weak lower back":"お尻が弱いと腰も弱くなる","Minutes of stretching":"分のストレッチ","Tony's rule for every workout. Your session comes with a plan built for your training.":"毎回のトレーニングでのTonyのルール。セッションにはあなたのトレーニングに合わせたプランが付きます。","Book a Recovery Session":"リカバリーセッションを予約","Percussion":"パーカッション","Wooden mallet therapy":"木槌セラピー","Who comes to the table":"施術を受けている方","Bodybuilders":"ボディビルダー","Ironman athletes":"アイアンマン選手","Construction crews":"建設作業員","Runners":"ランナー","Office workers":"会社員","Weekend warriors":"週末アスリート","Alignment":"調整","Myofascial release":"筋膜リリース","About the practice":"サロンについて","One practitioner. Every session.":"施術者は一人。毎回、本人が担当。","Body Recovery Japan is Tony's own practice. There's no assistant handing you off: he does the assessment, the adjustment and the release himself, every time. Clients come for pain and stay for monthly maintenance.":"Body Recovery JapanはTony自身のサロンです。アシスタントに任せることはなく、チェック、調整、リリースまで毎回本人が行います。痛みで来院し、月1回のメンテナンスで通い続ける方が多くいます。","Mon–Sat":"月〜土","Open 6 days":"週6日営業","Always with Tony":"常にTonyが担当","Languages":"対応言語","Now also seeing clients in South Florida (Pompano Beach). Ask about dates.":"南フロリダ（ポンパノビーチ）でも施術を始めました。日程はお問い合わせください。","Hours":"営業時間","Monday":"月曜日","Tuesday":"火曜日","Wednesday":"水曜日","Thursday":"木曜日","Friday":"金曜日","Saturday":"土曜日","Sunday":"日曜日","Closed":"定休日","11:00 AM – 5:30 PM":"11:00〜17:30","Closed now · Orlando time":"現在営業時間外・オーランド時間","Open now · Orlando time":"現在営業中・オーランド時間","Orlando time":"オーランド時間","Release":"リリース","Massage & myofascial":"マッサージ・筋膜","Massage therapy":"マッサージセラピー","Release the knots. Move freely.":"こりをほぐし、自由に動く。","Stress and heavy training contract the muscle until it can't relax on its own. Those are tension points. Massage therapy and myofascial release take them out, so the alignment holds.":"ストレスやハードなトレーニングで筋肉は縮み、自力でゆるまなくなります。それが緊張ポイントです。マッサージと筋膜リリースで取り除くことで、調整した状態が長持ちします。","Myofascial release on tension points":"緊張ポイントへの筋膜リリース","Wooden mallet percussion, a Japanese technique":"日本の技法、木槌パーカッション","Cupping therapy":"カッピング","Combined with chiropractic in the same session":"同じセッションでカイロプラクティックと組み合わせ","Explore Massage Therapy":"マッサージセラピーを見る","Stop living with the pain.":"痛みと暮らすのは終わりに。","One full-body session. Tony will tell you exactly what your body needs.":"全身セッション1回で、あなたの体に何が必要かTonyがはっきりお伝えします。","Book on WhatsApp":"WhatsAppで予約","Japanese chiropractic, spinal decompression and myofascial release in Orlando, Florida.":"フロリダ州オーランドで日本式カイロプラクティック、脊椎デコンプレッション、筋膜リリース。","Quick links":"クイックリンク","About Tony":"Tonyについて","Visit us":"アクセス","Copy":"コピー","Mon – Sat":"月〜土","Open in Google Maps":"Googleマップで開く","© 2026 Body Recovery Japan, Tony Koike. All rights reserved.":"© 2026 Body Recovery Japan, Tony Koike. All rights reserved.","Privacy":"プライバシー","Terms":"利用規約","Back to top":"トップへ戻る","Book First Session":"初回を予約","Call":"電話","Open menu":"メニューを開く","Close menu":"メニューを閉じる","Previous review":"前の口コミ","Next review":"次の口コミ","Tony Koike in black scrubs, arms crossed, in front of wood slat panels":"木製パネルの前で腕を組む黒いユニフォームのTony Koike","Tony Koike adjusting a client's lower back on a treatment table":"施術台でお客様の腰を調整するTony Koike","Tony Koike using a wooden mallet for percussion therapy on a client's back":"木槌でお客様の背中を施術するTony Koike","Who comes to Tony":"Tonyのお客様","Hip alignment on the treatment table":"施術台での骨盤調整","Myofascial release on a client's back":"背中の筋膜リリース","Wooden mallet percussion therapy":"木槌パーカッションセラピー","Tony Koike performing myofascial release":"筋膜リリースを行うTony Koike","YouTube interview":"YouTubeインタビュー","Open the location in Google Maps":"Googleマップで場所を開く","Copied: ":"コピーしました："}};
+  var LANG = 'en';
+  function tr(k){ return (LANG !== 'en' && I18N[LANG] && I18N[LANG][k]) || k; }
+  var WA = {en:"Hi Tony! I'd like to book a session.", pt:"Olá Tony! Gostaria de agendar uma sessão.", es:"¡Hola Tony! Me gustaría reservar una sesión.", ja:"こんにちは、Tonyさん。セッションを予約したいです。"};
+  function setBook(){ var m = encodeURIComponent(WA[LANG] || WA.en); document.querySelectorAll('.js-book').forEach(function(a){ a.href = 'https://wa.me/14077218112?text=' + m; }); }
+
+  // Collect translatable text nodes and attributes once
+  var textNodes = [], attrNodes = [];
+  (function collect(){
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {acceptNode:function(n){ var t = n.parentElement && n.parentElement.tagName; if(t==='SCRIPT'||t==='STYLE'||t==='OPTION') return 2; return n.nodeValue.trim() ? 1 : 2; }});
+    var n; while((n = w.nextNode())){ var k = n.nodeValue.trim().replace(/\s+/g,' '); if(I18N.pt[k]) textNodes.push({n:n, orig:n.nodeValue, key:k}); }
+    document.querySelectorAll('[alt],[aria-label]').forEach(function(el){ ['alt','aria-label'].forEach(function(a){ var v = el.getAttribute(a); if(v && I18N.pt[v.trim()]) attrNodes.push({el:el, a:a, orig:v, key:v.trim()}); }); });
+  })();
+  function applyLang(l){
+    LANG = I18N[l] ? l : 'en';
+    document.documentElement.lang = LANG;
+    textNodes.forEach(function(o){
+      if(LANG === 'en'){ o.n.nodeValue = o.orig; return; }
+      var m = o.orig.match(/^(\s*)[\s\S]*?(\s*)$/);
+      o.n.nodeValue = m[1] + tr(o.key) + m[2];
+    });
+    attrNodes.forEach(function(o){ o.el.setAttribute(o.a, LANG === 'en' ? o.orig : tr(o.key)); });
+    document.querySelectorAll('.js-lang').forEach(function(sel){ sel.value = LANG; });
+    setBook(); updateOpen();
+    try{ localStorage.setItem('tk-lang', LANG); }catch(e){}
+  }
+
+  // Desktop dropdowns: click/keyboard toggle (hover handled by CSS)
+  var items = document.querySelectorAll('.nav-item.has-dd');
+  items.forEach(function(it){
+    var b = it.querySelector('.nav-btn');
+    b.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = !it.classList.contains('open');
+      items.forEach(function(o){ o.classList.remove('open'); o.querySelector('.nav-btn').setAttribute('aria-expanded','false'); });
+      if(open){ it.classList.add('open'); b.setAttribute('aria-expanded','true'); }
+    });
+    it.querySelectorAll('.dropdown a').forEach(function(a){ a.addEventListener('click', function(){ it.classList.remove('open'); }); });
+  });
+  document.addEventListener('click', function(){ items.forEach(function(o){ o.classList.remove('open'); }); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ items.forEach(function(o){ o.classList.remove('open'); }); closeDrawer(); } });
+
+  // Mobile drawer
+  var drawer = document.getElementById('drawer'), burger = document.getElementById('burger');
+  function openDrawer(){ drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false'); burger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+  function closeDrawer(){ drawer.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+  burger.addEventListener('click', openDrawer);
+  document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
+
+  // Reviews carousel
+  var track = document.getElementById('revTrack');
+  function step(dir){ var card = track.querySelector('.rev'); var w = card.getBoundingClientRect().width + 20; track.scrollBy({left: dir*w, behavior:'smooth'}); }
+  document.getElementById('revPrev').addEventListener('click', function(){ step(-1); });
+  document.getElementById('revNext').addEventListener('click', function(){ step(1); });
+  track.addEventListener('keydown', function(e){ if(e.key==='ArrowRight'){ e.preventDefault(); step(1);} if(e.key==='ArrowLeft'){ e.preventDefault(); step(-1);} });
+
+  // Hours: highlight today and show open/closed in Orlando time
+  function updateOpen(){ try{
+    var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get = function(t){ var p = parts.find(function(x){return x.type===t}); return p ? p.value : ''; };
+    var dayIdx = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+    var mins = (parseInt(get('hour'),10)%24)*60 + parseInt(get('minute'),10);
+    document.querySelectorAll('#hoursList [data-d="'+dayIdx+'"]').forEach(function(el){ el.classList.add('today'); });
+    var isOpen = dayIdx>=1 && dayIdx<=6 && mins>=660 && mins<1050;
+    var on = document.getElementById('openNow');
+    on.classList.toggle('is-open', isOpen);
+    on.querySelector('span').textContent = tr(isOpen ? 'Open now · Orlando time' : 'Closed now · Orlando time');
+  }catch(e){} }
+
+  // Copy phone / email
+  var toast = document.getElementById('toast'), tt;
+  function show(t){ toast.textContent = t; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var v = b.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(v).then(function(){ show(tr('Copied: ') + v); }, function(){ show(v); });
+      } else { show(v); }
+    });
+  });
+  // Language: ?#pt style hash, saved choice, then browser language
+  document.querySelectorAll('.js-lang').forEach(function(sel){ sel.addEventListener('change', function(){ applyLang(sel.value); }); });
+  var start = 'en', h = (location.hash || '').slice(1);
+  if(I18N[h]) start = h;
+  else { var saved = null; try{ saved = localStorage.getItem('tk-lang'); }catch(e){}
+    if(saved && (saved === 'en' || I18N[saved])) start = saved;
+    else { var nl = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0,2).toLowerCase(); if(I18N[nl]) start = nl; } }
+  applyLang(start);
+})();
+</script>
+
+</body>
+</html>
